@@ -1,0 +1,80 @@
+name: drivepass_kiosk
+description: DrivePass – Driving License Application Kiosk
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # Camera
+  camera: ^0.10.5+9
+  camera_windows: ^0.2.1
+
+  # ML / Face Detection
+  google_mlkit_face_detection: ^0.9.0
+
+  # OCR
+  google_mlkit_text_recognition: ^0.11.0
+
+  # Image handling
+  image: ^4.1.7
+  image_picker: ^1.0.7
+
+  # HTTP / API
+  dio: ^5.4.1
+
+  # Local storage / session
+  flutter_secure_storage: ^9.0.0
+
+  # UI
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.0
+  google_fonts: ^6.2.1
+  gap: ^3.0.1
+  shimmer: ^3.0.0
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  logger: ^2.2.0
+
+  # Window / Kiosk
+  window_manager: ^0.3.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.3.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/fonts/
+  fonts:
+    - family: Rajdhani
+      fonts:
+        - asset: assets/fonts/Rajdhani-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Rajdhani-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Rajdhani-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Rajdhani-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Rajdhani-Bold.ttf
+          weight: 700
