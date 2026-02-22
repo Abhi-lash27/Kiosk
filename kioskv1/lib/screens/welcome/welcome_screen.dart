@@ -76,7 +76,7 @@ class _WelcomeScreenState extends State<WelcomeScreen>
                       end: Alignment.bottomRight,
                     ).createShader(bounds),
                     child: const Text(
-                      'DRIVEPASS',
+                      'APP TITLE',
                       style: TextStyle(
                         fontFamily: 'Rajdhani',
                         fontSize: 72, fontWeight: FontWeight.w700,

@@ -55,7 +55,7 @@ class _TopBarState extends State<TopBar> {
               _BlinkDot(),
               const SizedBox(width: 10),
               const Text(
-                'DRIVEPASS',
+                'APP TITLE',
                 style: TextStyle(
                   fontFamily: 'Rajdhani',
                   fontSize: 20, fontWeight: FontWeight.w700,

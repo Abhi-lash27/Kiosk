@@ -77,6 +77,9 @@ drivepass_kiosk/
 flutter pub get
 ```
 
+### 1.1. Install packages for Backend
+pip install mediapipe fastapi uvicorn opencv-python numpy pillow python-multipart
+
 ### 2. Add Rajdhani fonts
 Download Rajdhani from [Google Fonts](https://fonts.google.com/specimen/Rajdhani),
 place the `.ttf` files in `assets/fonts/`:
@@ -102,6 +105,11 @@ static const String _baseUrl = 'https://api.yourbackend.com/v1';
 ### 5. Run on Windows
 ```bash
 flutter run -d windows
+```
+
+### 5.5. Run Backend - Python
+```python
+uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 
 ### 6. Build release
